@@ -14,7 +14,6 @@ Enter spend, new customers, monthly ARPA, gross margin % and monthly churn % per
 - ✅ One free file (`index.html`), no CDN, no build step, no sign-up
 - ✅ Local-first: autosaves to `localStorage`, export/import JSON
 - ✅ Sample data included, mobile-friendly, keyboard-accessible (labels, focus rings, aria-live results)
-- ✅ MIT licensed
 
 ## Try it
 1. Download this repo (or just `index.html`).
@@ -33,5 +32,3 @@ node tests/test.js
 - No ad-platform integrations — by design: no accounts, no paid APIs, no data leaving the browser.
 - Estimates for discussion and prioritisation, not financial advice.
 
-## License
-MIT — see [LICENSE](LICENSE). Free forever, use it commercially, fork it.
