@@ -2,7 +2,10 @@
 
 ![CAC Payback Steroid](assets/hero.svg)
 
-**Which channels actually pay back — and which burn cash?**
+**Which channel pays back — and which quietly burns cash?**
+
+> Proof: CAC, LTV and payback ranked per channel from your own spend and conversion numbers; the LTV model's limits are stated in the app.
+> **Try it: open `index.html`, enter two channels, compare payback months.**
 
 ## Problem
 Rank every acquisition channel by CAC, LTV, LTV:CAC and payback months in seconds. One free file, your numbers never leave your browser.
@@ -31,4 +34,3 @@ node tests/test.js
 - Fully-loaded CAC (salaries, tools, overhead) is only as complete as the spend you enter.
 - No ad-platform integrations — by design: no accounts, no paid APIs, no data leaving the browser.
 - Estimates for discussion and prioritisation, not financial advice.
-
